@@ -1,0 +1,6 @@
+{
+  "name": "PSX PULSE",
+  "description": "Pakistan Stock Exchange Market Intelligence & Technical Analysis Terminal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

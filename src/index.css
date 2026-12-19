@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg-primary: #080D12;
+  --color-bg-secondary: #101820;
+  --color-bg-panel: #151D29;
+  --color-neon-green: #00FFA3;
+  --color-neon-red: #FF3158;
+  --color-electric-cyan: #00D9FF;
+  --color-cyber-purple: #A855F7;
+  --color-text-primary: #F0F5FA;
+  --color-text-secondary: #8B9BAC;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #080D12;
+    color: #F0F5FA;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.terminal-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.panel-surface {
+  background-color: #151D29;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.secondary-surface {
+  background-color: #101820;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Custom sleek terminal scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080D12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 155, 172, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 217, 255, 0.45);
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+.animate-flow-dash {
+  stroke-dasharray: 6 8;
+  animation: flowDash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flow-dash {
+    animation: none;
+  }
+}
